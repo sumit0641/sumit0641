@@ -3,7 +3,7 @@
 
 <img align="right" alt="Chill" width="400" src="https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3c285amEzNGF0ZjVmNHE0bWE1ZDZiOThzdmZ5cHZ4Z2xyZ2tyOHo5aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/S9d8XB557e8phGLBVS/giphy.webp">
 
-- 🌱 I’m currently learning **Spring boot , React**
+- 🌱 I’m currently learning **java script**
 
 - 👨‍💻 All of my projects are available at [https://github.com/sumit0641/sumit0641](https://github.com/sumit0641/sumit0641)
 
