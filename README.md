@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/sumit0641/sumit0641](https://github.com/sumit0641/sumit0641)
 
-- 💬 Ask me about **java**
+- 💬 Ask me about **logic**
 
 - 📫 How to reach me **sumitkumaryadav1810@gmail.com**
 
